@@ -1,0 +1,140 @@
+:root {
+    --text: #001B48;
+    --heading: #02457A;
+    --accent: #018ABE;
+    --border: #97CADB;
+    --background: #D6E8EE;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    display: flex;
+    color: var(--text);
+    background-color: var(--background);
+    flex-direction: column;
+    align-items: center;
+    max-width: 100vw;
+    margin: 0;
+    gap: 10px;
+}
+
+.site_header {
+    text-align: center;
+    border: 3px var(--border) solid;
+    border-radius: 15px;
+    padding: 2px;
+    max-width: 1000px;
+    width: 100%;
+    font-weight: bold;
+
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    border: 3px var(--border) solid;
+    border-radius: 15px;
+    max-width: 1000px;
+    width: 100%;
+    gap: 10px;
+}
+
+.main h2 {
+    text-align: center;
+    border: 3px var(--border) solid;
+    color: var(--background);
+    background-color: var(--accent);
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 0;
+
+}
+
+input {
+    padding: 10px;
+    border: 3px var(--border) solid;
+    border-radius: 12px;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+input:focus {
+    border-color: var(--accent);
+}
+
+.input_section,
+.output_section {
+    flex: 1;
+}
+
+.input_section {
+    padding: 10px;
+}
+
+.output_section {
+    padding: 10px;
+    border-left: 3px solid var(--border);
+}
+
+[hidden] {
+    display: none;
+}
+
+#total_error {
+    white-space: pre-line;
+    background-color: #fff;
+    border: 3px var(--border) solid;
+    border-radius: 15px;
+    padding: 15px;
+    font-weight: bold;
+    color: var(--heading);
+}
+
+#total_result {
+    white-space: pre-line;
+    background-color: #fff;
+    border: 3px var(--accent) solid;
+    border-radius: 15px;
+    padding: 15px;
+    font-weight: bold;
+    color: var(--heading);
+}
+
+#total_error:empty,
+#total_result:empty {
+    display: none;
+}
+
+.site_footer {
+    text-align: center;
+    border: 3px var(--border) solid;
+    border-radius: 15px;
+    padding: 2px;
+    max-width: 1000px;
+    width: 100%;
+    font-weight: bold;
+}
+
+.site_footer p{
+    font-size: 12px;
+}
+
+@media screen and (max-width: 600px) {
+    .site_header {
+        padding: 10px;
+
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .output_section {
+        border-left: none;
+        border-top: 3px solid var(--border);
+    }
+}

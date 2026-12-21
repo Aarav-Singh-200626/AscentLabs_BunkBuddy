@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bunk Buddy</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site_header">
+        <h1>Bunk Buddy</h1>
+        <p>The Best Bunking Assistant, since 2026</p>
+    </header>
+    <main class="main">
+        <section class="input_section">
+            <h2>Your attendance</h2>
+
+            <label for="total_percent">Minimum attendance needed (%)</label><br />
+            <input type="number" id="total_percent" value="75" min="1" max="99" required /><br />
+
+            <label for="total_held">Classes held so far</label><br />
+            <input type="number" id="total_held" value="" min="1" required /><br />
+
+            <label for="total_attended">Classes you attended</label><br />
+            <input type="number" id="total_attended" value="" min="0" required /><br />
+
+            <label for="total_semester">Total classes in the semester (Optional, but gives a more
+                accurate answer)</label><br />
+            <input type="number" id="total_semester" value="" min="1" /><br />
+
+            <p id="total_error"></p>
+        </section>
+
+        <section class="output_section">
+            <h2>To Bunk or Not to Bunk</h2>
+            <p id="total_hint">Fill in your details to see your attendance</p>
+            <section id="total_answer" class="answer_box">
+                <p id="total_result"></p>
+            </section>
+        </section>
+    </main>
+    <footer class="site_footer">
+        <p>Made by <a href="https://github.com/Aarav-Singh-200626/AscentLabs_BunkBuddy">Aarav Singh</a></p>
+        <p>Results are estimates, always verify with your official college portal/s </p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
