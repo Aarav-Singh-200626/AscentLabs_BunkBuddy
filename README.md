@@ -10,6 +10,9 @@ Bunk Buddy is an attendance calculator for students. Enter how many classes have
 
 ![Bunk Buddy screenshot](screenshot.png)
 
+On Phone
+![Bunk Buddy screenshot](screenshot2.png)
+
 ## Features
 
 - **Instant results:** updates as you type, no button needed
